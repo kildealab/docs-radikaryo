@@ -1,4 +1,5 @@
 site_name: RadiKaryo Web
+site_url: https://samyb-23.github.io/docs-radikaryo/
 nav:
   - Home: index.md
   - About: about.md
