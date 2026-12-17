@@ -2,6 +2,5 @@
 
 In development...
 
-Author:
+Author: Samy Boutros, [Kildea Lab](https://kildealab.com)
 
-Contact:
