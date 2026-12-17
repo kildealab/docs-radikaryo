@@ -4,8 +4,6 @@ Click on the [RadiKaryo](https://radikaryo.kildealab.com)<sup><a id="cite-1" hre
 
 ## Input SDD or SDR files
 
-### A. Data
-
 #### 1. Choose data file type 
 
 - **Standard for DNA Damage (SDD) file<sup><a id="cite-2" href="#ref-2">[2]</a></sup>**: an SDD file, with the DNA damage before repair. 
@@ -28,27 +26,36 @@ Optionally, you can paste your SDD/SDR data in the text box/ If the text box dat
 
 <p align = "center">
 <img src="img/data_section.svg" alt="RadiKaryo Data section options"><br>
-<em> How to use the different options in the Data section.</em>
+<em> How to use the different options in the Input SDD or SDR files section.</em>
 </p>
 
-### B. Genome
+## Choose Genome Build
 
-#### Human genome files
+#### 1. Human genome files
 Centromere and cytoband ranges for each human chromosome can be specified using the following human genome builds: T2T-CHM13v2.0 (hs1) (2022), GRCh38 (hg38) (2013), GRCh37 (hg19) (2009), obtained from the [USCS Genome Browser](https://genome.ucsc.edu/cgi-bin/hgTables)<sup><a id="cite-5" href="#ref-5">[5]</a></sup>. The cytobands are shown in the zoomed view of a chromosome, not the overall karyogram image.
 
-#### Generic genome
+#### 2. Generic genome
 If the user is unsure of their genome, or their genome model does not resemble any realistic genome, this options allows all chromosomes to be drawn with centromeres at 50% of their lengths, with no additional cytoband information in the detailed chromosome view.
 
-#### User-defined genome files
+#### 3. User-defined genome files
 Specify your own cytoband file (centromeres + cytobands) or centromere file (centromeres only), obtained from [USCS Genome Browser](https://genome.ucsc.edu/cgi-bin/hgTables), **unzipped**.
 Give **one** file, and say which kind it is:
 
 - **Cytoband file**: draws the centromeres (from its `acen` bands) and the cytobands in the detailed chromosome view.
 - **Centromere file**: draws only the centromeres, at their positions in base pairs. No cytobands are drawn in the detailed chromosome view.
 
+#### 4. Warnings 
 If you specify one file type but input another, a warning will appear above the paste box asking you to switch the specified file type or the input file. 
 
-#### How to download from the [UCSC Genome Browser](https://genome.ucsc.edu/cgi-bin/hgTables): 
+#### 5. Text Box
+You can also paste a genome file's contents into the paste box
+
+<p align = "center">
+<img src="img/genome_section.svg" alt="RadiKaryo Genome section options"><br>
+<em> How to use the different options in the Choose Genome Build section.</em>
+</p>
+
+### How to download from the [UCSC Genome Browser](https://genome.ucsc.edu/cgi-bin/hgTables): 
 1. Choose your genome and assembly. 
 2. Choose group **Mapping and Sequencing**. 
 3. Choose track **Chromosome Band** (table `cytoBand`) or **Centromeres** (table `centromeres`).
@@ -87,10 +94,10 @@ chr2    92188145    94090557
 - A chromosome missing from your centromere file gets its centromere at 50% of its length.
 - Centromeres are taken from the `acen` bands as given in the cytoband file: RadiKaryo does not check them.
 
-### C. Submit 
+### Submit 
 Sends the data to the server and runs RadiKaryo. Large files can take a minute or two.
 
-### D. Open Karyogram Viewer
+### Open Karyogram Viewer
 Opens an overlay with two tabs, one with the karyogram and one with the summary file for quick checking. See below for more details of how to use the Karyogram web viewer. 
 
 #### Using Karyogram Web Viewer
@@ -126,7 +133,7 @@ Opens an overlay with two tabs, one with the karyogram and one with the summary 
 <em> How to use the different sections of the detailed chromosome viewer after clicking a chromosome in the karyogram web viewer.</em>
 </p>
 
-### E. Download summary file 
+### Download summary file 
 Quickly download .txt summary file of the SDD/SDR files, summarizing the simulation parameters as well as the number and type of damage/mutation across each chromosome per cell, for each cell, as well as across all cells in a simulation.  
 
 
