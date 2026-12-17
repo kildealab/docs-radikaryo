@@ -1,0 +1,2 @@
+# Ignore site files after building mkdocs site
+site/
