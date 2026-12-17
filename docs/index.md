@@ -4,7 +4,7 @@ Click on the [RadiKaryo](https://radikaryo.kildealab.com)<sup><a id="cite-1" hre
 
 ## Input SDD or SDR files
 
-### Data
+### A. Data
 
 #### 1. Choose data file type 
 
@@ -31,7 +31,7 @@ Optionally, you can paste your SDD/SDR data in the text box/ If the text box dat
 <em> How to use the different options in the Data section.</em>
 </p>
 
-### Genome
+### B. Genome
 
 #### Human genome files
 Centromere and cytoband ranges for each human chromosome can be specified using the following human genome builds: T2T-CHM13v2.0 (hs1) (2022), GRCh38 (hg38) (2013), GRCh37 (hg19) (2009), obtained from the [USCS Genome Browser](https://genome.ucsc.edu/cgi-bin/hgTables)<sup><a id="cite-5" href="#ref-5">[5]</a></sup>. The cytobands are shown in the zoomed view of a chromosome, not the overall karyogram image.
@@ -87,10 +87,10 @@ chr2    92188145    94090557
 - A chromosome missing from your centromere file gets its centromere at 50% of its length.
 - Centromeres are taken from the `acen` bands as given in the cytoband file: RadiKaryo does not check them.
 
-### 3. Submit 
+### C. Submit 
 Sends the data to the server and runs RadiKaryo. Large files can take a minute or two.
 
-### 4. Open Karyogram Viewer
+### D. Open Karyogram Viewer
 Opens an overlay with two tabs, one with the karyogram and one with the summary file for quick checking. See below for more details of how to use the Karyogram web viewer. 
 
 #### Using Karyogram Web Viewer
@@ -126,7 +126,7 @@ Opens an overlay with two tabs, one with the karyogram and one with the summary 
 <em> How to use the different sections of the detailed chromosome viewer after clicking a chromosome in the karyogram web viewer.</em>
 </p>
 
-### 5. Download summary file 
+### E. Download summary file 
 Quickly download .txt summary file of the SDD/SDR files, summarizing the simulation parameters as well as the number and type of damage/mutation across each chromosome per cell, for each cell, as well as across all cells in a simulation.  
 
 
