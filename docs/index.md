@@ -34,7 +34,7 @@ Optionally, you can paste your SDD/SDR data in the text box/ If the text box dat
 #### 1. Human genome files
 Centromere and cytoband ranges for each human chromosome can be specified using the following human genome builds: T2T-CHM13v2.0 (hs1) (2022), GRCh38 (hg38) (2013), GRCh37 (hg19) (2009), obtained from the [USCS Genome Browser](https://genome.ucsc.edu/cgi-bin/hgTables)<sup><a id="cite-5" href="#ref-5">[5]</a></sup>. The cytobands are shown in the zoomed view of a chromosome, not the overall karyogram image.
 
-#### 2. Generic genome
+#### 2. Metacentric genome
 If the user is unsure of their genome, or their genome model does not resemble any realistic genome, this options allows all chromosomes to be drawn with centromeres at 50% of their lengths, with no additional cytoband information in the detailed chromosome view.
 
 #### 3. User-defined genome files
